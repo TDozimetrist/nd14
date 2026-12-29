@@ -1,68 +1,101 @@
 - type: entity
-  parent: RMCHeadsetSPPVz1Doz_
-  id: NDHeadsetSPPVZ1Doz
+  parent: NDHeadsetSPPVZ1_
+  id: NDHeadsetSPPVZ1
   name: ГСШ-05
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - NDEncryptionKeyVZ1
+      - NDEncryptionKeySPPVz1
       - RMCEncryptionKeySPP
 
 - type: entity
-  parent: RMCHeadsetSPPVz2Doz_
-  id: NDHeadsetSPPVZ2Doz
+  abstract: true
+  parent: RMCHeadsetIconsSPP
+  id: NDHeadsetSPPVZ1_
+  components:
+  - type: GrantSquadLeaderTracker
+    defaultMode: NDSlVz1SPP
+    trackerModes:
+    - NDSlVz1SPP
+  - type: GrantTacMapAlert
+
+- type: entity
+  parent: NDHeadsetSPPVZ1_
+  id: NDHeadsetSPPVZ2
   name: ГСШ-05
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - NDEncryptionKeyKallVZ2
+      - NDEncryptionKeySPPVz2
       - RMCEncryptionKeySPP
 
 - type: entity
-  parent: RMCHeadsetSPPVz3Doz_
-  id: NDHeadsetSPPVZ3Doz
+  abstract: true
+  parent: RMCHeadsetIconsSPP
+  id: NDHeadsetSPPVZ1_
+  components:
+  - type: GrantSquadLeaderTracker
+    defaultMode: NDSlVz2SPP
+    trackerModes:
+    - NDSlVz2SPP
+  - type: GrantTacMapAlert
+
+- type: entity
+  parent: NDHeadsetSPPVZ1_
+  id: NDHeadsetSPPVZ3
   name: ГСШ-05
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - NDEncryptionKeyKallVZ3
+      - NDEncryptionKeySPPVz3
       - RMCEncryptionKeySPP
 
 - type: entity
-  parent: RMCHeadsetSPPCMDDoz_
-  id: NDHeadsetSPPVZ1KDoz
+  abstract: true
+  parent: RMCHeadsetIconsSPP
+  id: NDHeadsetSPPVZ1_
+  components:
+  - type: GrantSquadLeaderTracker
+    defaultMode: NDSlVz3SPP
+    trackerModes:
+    - NDSlVz3SPP
+  - type: GrantTacMapAlert
+
+- type: entity
+  parent: NDHeadsetSPPCommand
+  id: NDHeadsetSPPVZ1Command
   name: ГСШ-05К
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - NDEncryptionKeyVZ1
+      - NDEncryptionKeySPPVz1
       - RMCEncryptionKeySPP
-      - NDEncryptionKeyKallCMDDoz
+      - NDEncryptionKeySPPCommand
 
 - type: entity
-  parent: RMCHeadsetSPPCMDDoz_
-  id: NDHeadsetSPPVZ2KDoz
+  parent: NDHeadsetSPPCommand
+  id: NDHeadsetSPPVZ2Command
   name: ГСШ-05К
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - NDEncryptionKeyKallVZ2
+      - NDEncryptionKeySPPVz2
       - RMCEncryptionKeySPP
-      - NDEncryptionKeyKallCMDDoz
+      - NDEncryptionKeySPPCommand
 
 - type: entity
-  parent: RMCHeadsetSPPCMDDoz_
-  id: NDHeadsetSPPVZ3KDoz
+  parent: NDHeadsetSPPCommand
+  id: NDHeadsetSPPVZ3Command
   name: ГСШ-05К
   components:
   - type: ContainerFill
     containers:
       key_slots:
-      - NDEncryptionKeyKallVZ3
+      - NDEncryptionKeySPPVz3
       - RMCEncryptionKeySPP
-      - NDEncryptionKeyKallCMDDoz
+      - NDEncryptionKeySPPCommand

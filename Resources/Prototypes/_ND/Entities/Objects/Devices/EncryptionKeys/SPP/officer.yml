@@ -1,6 +1,6 @@
 - type: entity
   parent: CMEncryptionKey
-  id: NDEncryptionKeyKallCMDSPP
+  id: NDEncryptionKeySPPCommand
   name: Ключ шифрования офицерского состава
   description: Похоже над данным ключом шифрования очень долго работала служба ЗГТ, надеюсь он не попадет в плохие руки.
   components:

@@ -1,5 +1,5 @@
 - type: radioChannel
-  id: NDVZ1Kluch
+  id: NDVZ1SPP
   name: ВЗ1
   keycode: "1"
   frequency: 126
@@ -7,7 +7,7 @@
   longRange: true
 
 - type: radioChannel
-  id: NDVZ2Kluch
+  id: NDVZ2SPP
   name: ВЗ2
   keycode: "2"
   frequency: 175
@@ -15,7 +15,7 @@
   longRange: true
 
 - type: radioChannel
-  id: NDVZ3Kluch
+  id: NDVZ3SPP
   name: ВЗ3
   keycode: "3"
   frequency: 145
